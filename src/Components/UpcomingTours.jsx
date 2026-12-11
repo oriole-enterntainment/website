@@ -49,11 +49,7 @@ const rawArtistsData = [
     image: "osho-jain-tour.jpg",
     description: "Indie singer-songwriter weaving magic with his acoustic tunes.",
     shows: [
-      "Nov 28, 2026 - Bengaluru",
-      "Nov 29, 2026 - Hyderabad",
-      "Dec 4, 2026 - Mumbai",
-      "Dec 5, 2026 - Pune",
-      "Dec 6, 2026 - Goa",
+      
       "Dec 12, 2026 - Manali",
       "Dec 13, 2026 - Chandigarh",
       "Dec 18, 2026 - Delhi",
@@ -94,20 +90,7 @@ const rawArtistsData = [
     shows: [
       
    
-     "Nov 14, 2026 - Vasantrao Deshpande Hall: Nagpur",
-          "Nov 15, 2026 - Kedarnath Sahni Auditorium: Delhi",
-          "Nov 16, 2026 - Akola",
-          "Nov 19, 2026 - Durg",
-          "Nov 20, 2026 - Raipur",
-          "Nov 21, 2026 - Bilaspur",
-          "Nov 22, 2026 - Sanghli",
-          "Nov 27, 2026 - Jawaharlal Nehru Memorial Hall: Pune",
-          "Nov 28, 2026 - Vadodara",
-          "Nov 29, 2026 - Dhano Dhanyo Auditorium: Kolkata",
-          "Nov 30, 2026 - Rajkot",
-          "Dec 4, 2026 - Bhubaneswar",
-          "Dec 5, 2026 - Patna",
-          "Dec 6, 2026 - Kolkata",
+     
           "Dec 11, 2026 - Bengaluru",
           "Dec 12, 2026 - Bengaluru",
           "Dec 13, 2026 - Bengaluru",
@@ -180,7 +163,7 @@ const rawArtistsData = [
     image: "avinash-gupta.jpg",
     description: "Rising star with a unique blend of storytelling.",
     shows: [
-      "Dec 6, 2026 - Bengaluru",
+      
       "Dec 18, 2026 - Ahmedabad",
       "Dec 19, 2026 - Vadodara",
       "Dec 20, 2026 - Rajkot",
@@ -198,8 +181,7 @@ const rawArtistsData = [
     description: "Master of relatable anecdotes and storytelling.",
     shows: [
       
-      "Nov 28, 2026 - DOME, Mumbai",
-      "Dec 5, 2026 - Nazrul Mancha: Southern Avenue, Kolkata",
+     
       "Dec 12, 2026 - Jawaharlal Nehra Memorial Hall, Pune",
       "Dec 19, 2026 - KD Jadhav Indoor Hall, New Delhi",
       "Dec 20, 2026 - KD Jadhav Indoor Hall, New Delhi",
@@ -237,10 +219,7 @@ const rawArtistsData = [
     image: "lakhwinder-wadali.jpg",
     description: "Renowned classical and Sufi artist.",
     shows: [
-      "Oct 24, 2026 - Jaipur",
-      "Oct 31, 2026 - Hyderabad",
-      "Nov 14, 2026 - Ahmedabad",
-      "Nov 28, 2026 - Delhi",
+      
       "Dec 25, 2026 - Bangalore",
       "Jan 9, 2027 - Chandigarh",
       "Jan 16, 2027 - Pune",
@@ -275,18 +254,7 @@ const rawArtistsData = [
     image: "ravi-gupta.jpg",
     description: "Observational comedy that hits right at home.",
     shows: [
-      "Nov 19, 2026 - Mathura",
-          "Nov 20, 2026 - Mumbai",
-          "Nov 21, 2026 - YB Chavan Auditorium, Mumbai",
-          "Nov 22, 2026 - Bangalore",
-          "Nov 26, 2026 - Amritsar",
-          "Nov 27, 2026 - Vishnudas Bhave Natyagruha, Navi Mumbai",
-          "Nov 28, 2026 - Jawaharlal Nehru Memorial Hall, Pune",
-          "Nov 29, 2026 - Dhano Dhanyo Auditorium, Kolkata",
-          "Dec 4, 2026 - Mumbai",
-          "Dec 5, 2026 - Balwant Gargi Auditorium: Bathinda",
-          "Dec 6, 2026 - Guru Nanak Dev Bhawan: Ludhiana",
-          "Dec 10, 2026 - Agra",
+      
           "Dec 11, 2026 - Gwalior",
           "Dec 12, 2026 - Indore",
           "Dec 13, 2026 - Bhopal",
@@ -354,13 +322,7 @@ const rawArtistsData = [
     shows: [
      
      
-      "Nov 21, 2026 - Chandigarh",
-      "Nov 22, 2026 - Ludhiana",
-      "Nov 27, 2026 - Vadodara",
-      "Nov 28, 2026 - Ahmedabad",
-      "Nov 29, 2026 - Surat",
-      "Dec 5, 2026 - Hyderabad",
-      "Dec 6, 2026 - Bangalore",
+      
       "Dec 19, 2026 - Mumbai",
       "Dec 20, 2026 - Pune",
       "Dec 27, 2026 - Jaipur",
@@ -378,7 +340,7 @@ const rawArtistsData = [
     image: "akanksha-grover.jpg",
     description: "Engaging and dynamic performer.",
     shows: [
-      "Nov 20, 2026 - Kolkata",
+      
       "Jan 20, 2027 - Delhi",
       "Feb 27, 2027 - Mumbai"
 
